@@ -1,5 +1,5 @@
 <!-- quote:start -->
-> 우리는 IT 가 실패하면 조직 전체가 실패한다는 것을 몇 번이고 배운다. - p488
+> 개발자는 변경 사항을 축복으로 여겨야 한다. 변경 사항 때문에 우리가 여기 있는 것이다. 변화무쌍한 요구 사항이 우리 일의 핵심이다. 변경 사항이 있기에 우리 직업과 월급이 있는 것이다. 변화하는 요구사항을 받아서 적용하는 능력, 그리고 가급적 싸게 변경하는 능력에 우리의 일자리가 달려 있다. - p56
 
-<sub>🤖 매일 자동으로 선택된 오늘의 문구 · 2026-12-11 · [Roam](https://roamresearch.com/#/app/chitacan/page/kl5CnLJtv)</sub>
+<sub>🤖 매일 자동으로 선택된 오늘의 문구 · 2026-12-12 · [Roam](https://roamresearch.com/#/app/chitacan/page/ZK5zz0JPh)</sub>
 <!-- quote:end -->
