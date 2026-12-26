@@ -1,5 +1,7 @@
 <!-- quote:start -->
-> Why did the SRE cross the road? To optimize the traffic flow and reduce incident response time on the other side!
+> Q. 혹시 본인은 하는데, 다른 개발자는 안 하는 일이 있다면 뭘까요?
+>
+> A. 6개월간 프로젝트를 뛰고 나서 쉴 때, 프로젝트를 처음부터 다시 만들어요. 혼자서요. 대신 당시 작업의 핵심만 뽑아서 해요. 또 작업할 때 맘에 들지 않았던 도구가 있다면 바꿔 작업하죠.
 
-<sub>🤖 매일 자동으로 선택된 오늘의 문구 · 2026-12-26 · [Roam](https://roamresearch.com/#/app/chitacan/page/aomprVdd2)</sub>
+<sub>🤖 매일 자동으로 선택된 오늘의 문구 · 2026-12-27 · [Roam](https://roamresearch.com/#/app/chitacan/page/izK7VPYUY)</sub>
 <!-- quote:end -->
